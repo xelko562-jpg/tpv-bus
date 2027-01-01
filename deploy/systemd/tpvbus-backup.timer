@@ -1,0 +1,11 @@
+[Unit]
+Description=Run encrypted TPV-BUS backups every 15 minutes
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=15min
+Persistent=true
+Unit=tpvbus-backup.service
+
+[Install]
+WantedBy=timers.target

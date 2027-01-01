@@ -1,0 +1,22 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TPV BUS | Cooperativa 22 de Julio</title><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/logo.css"></head>
+<body>
+<section id="loginView" class="login-view" hidden>
+  <article class="login-card">
+    <div class="brand"><img src="/logo.jpg" alt="Logotipo de la cooperativa"><span>COOPERATIVA<br>22 DE JULIO</span></div>
+    <h1>Acceso administrativo</h1>
+    <p>Inicie sesión para abrir el panel de gestión.</p>
+    <form id="loginForm" class="login-form">
+      <label>Usuario<input name="username" autocomplete="username" required maxlength="64"></label>
+      <label>Contraseña<input name="password" type="password" autocomplete="current-password" required maxlength="128"></label>
+      <label>Código de autenticación de dos factores<input name="otp" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" minlength="6" maxlength="6" required></label>
+      <button class="action" type="submit">Iniciar sesión</button>
+    </form>
+    <div id="loginNotice" role="status" aria-live="polite"></div>
+  </article>
+</section>
+<div id="adminApp" hidden>
+  <aside><div class="brand"><img src="/logo.jpg" alt="Logotipo de la cooperativa"><span>COOPERATIVA<br>22 DE JULIO</span></div><p class="eyebrow">GESTIÓN DE TRANSPORTE</p><nav id="nav"></nav><footer>Ambato · Ecuador<br>TPV BUS · Gestión local</footer></aside>
+  <main><header><div><div class="eyebrow">CENTRO DE OPERACIONES</div><h1 id="title">Resumen</h1></div><div class="header-actions"><span class="badge">● Gestión local</span><button id="logoutButton" type="button">Cerrar sesión</button></div></header><div id="demoBanner" hidden>DEMOSTRACIÓN · Paradas y tarifas de prueba, sin validez comercial.</div><div id="notice" role="status" aria-live="polite"></div><section id="content"></section></main>
+</div>
+<script src="/app.js"></script></body></html>
+

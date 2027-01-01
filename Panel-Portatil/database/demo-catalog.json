@@ -1,0 +1,1003 @@
+{
+  "demo": true,
+  "stops": [
+    {
+      "id": 1,
+      "name": "Ambato",
+      "position": 1,
+      "active": 1
+    },
+    {
+      "id": 2,
+      "name": "Salcedo",
+      "position": 2,
+      "active": 1
+    },
+    {
+      "id": 3,
+      "name": "Latacunga",
+      "position": 3,
+      "active": 1
+    },
+    {
+      "id": 4,
+      "name": "Machachi",
+      "position": 4,
+      "active": 1
+    },
+    {
+      "id": 5,
+      "name": "Quito",
+      "position": 5,
+      "active": 1
+    },
+    {
+      "id": 6,
+      "name": "Guayllabamba",
+      "position": 6,
+      "active": 1
+    },
+    {
+      "id": 7,
+      "name": "Cayambe",
+      "position": 7,
+      "active": 1
+    },
+    {
+      "id": 8,
+      "name": "Otavalo",
+      "position": 8,
+      "active": 1
+    },
+    {
+      "id": 9,
+      "name": "Ibarra",
+      "position": 9,
+      "active": 1
+    },
+    {
+      "id": 10,
+      "name": "El Juncal",
+      "position": 10,
+      "active": 1
+    },
+    {
+      "id": 11,
+      "name": "San Gabriel",
+      "position": 11,
+      "active": 1
+    },
+    {
+      "id": 12,
+      "name": "Tulcán",
+      "position": 12,
+      "active": 1
+    }
+  ],
+  "fares": [
+    {
+      "id": 132,
+      "origin": 12,
+      "destination": 11,
+      "cents": 50,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 131,
+      "origin": 12,
+      "destination": 10,
+      "cents": 100,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 130,
+      "origin": 12,
+      "destination": 9,
+      "cents": 150,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 129,
+      "origin": 12,
+      "destination": 8,
+      "cents": 200,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 128,
+      "origin": 12,
+      "destination": 7,
+      "cents": 250,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 127,
+      "origin": 12,
+      "destination": 6,
+      "cents": 300,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 126,
+      "origin": 12,
+      "destination": 5,
+      "cents": 350,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 125,
+      "origin": 12,
+      "destination": 4,
+      "cents": 400,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 124,
+      "origin": 12,
+      "destination": 3,
+      "cents": 450,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 123,
+      "origin": 12,
+      "destination": 2,
+      "cents": 500,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 122,
+      "origin": 12,
+      "destination": 1,
+      "cents": 550,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 121,
+      "origin": 11,
+      "destination": 12,
+      "cents": 50,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 120,
+      "origin": 11,
+      "destination": 10,
+      "cents": 50,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 119,
+      "origin": 11,
+      "destination": 9,
+      "cents": 100,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 118,
+      "origin": 11,
+      "destination": 8,
+      "cents": 150,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 117,
+      "origin": 11,
+      "destination": 7,
+      "cents": 200,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 116,
+      "origin": 11,
+      "destination": 6,
+      "cents": 250,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 115,
+      "origin": 11,
+      "destination": 5,
+      "cents": 300,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 114,
+      "origin": 11,
+      "destination": 4,
+      "cents": 350,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 113,
+      "origin": 11,
+      "destination": 3,
+      "cents": 400,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 112,
+      "origin": 11,
+      "destination": 2,
+      "cents": 450,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 111,
+      "origin": 11,
+      "destination": 1,
+      "cents": 500,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 110,
+      "origin": 10,
+      "destination": 12,
+      "cents": 100,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 109,
+      "origin": 10,
+      "destination": 11,
+      "cents": 50,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 108,
+      "origin": 10,
+      "destination": 9,
+      "cents": 50,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 107,
+      "origin": 10,
+      "destination": 8,
+      "cents": 100,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 106,
+      "origin": 10,
+      "destination": 7,
+      "cents": 150,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 105,
+      "origin": 10,
+      "destination": 6,
+      "cents": 200,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 104,
+      "origin": 10,
+      "destination": 5,
+      "cents": 250,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 103,
+      "origin": 10,
+      "destination": 4,
+      "cents": 300,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 102,
+      "origin": 10,
+      "destination": 3,
+      "cents": 350,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 101,
+      "origin": 10,
+      "destination": 2,
+      "cents": 400,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 100,
+      "origin": 10,
+      "destination": 1,
+      "cents": 450,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 99,
+      "origin": 9,
+      "destination": 12,
+      "cents": 150,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 98,
+      "origin": 9,
+      "destination": 11,
+      "cents": 100,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 97,
+      "origin": 9,
+      "destination": 10,
+      "cents": 50,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 96,
+      "origin": 9,
+      "destination": 8,
+      "cents": 50,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 95,
+      "origin": 9,
+      "destination": 7,
+      "cents": 100,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 94,
+      "origin": 9,
+      "destination": 6,
+      "cents": 150,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 93,
+      "origin": 9,
+      "destination": 5,
+      "cents": 200,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 92,
+      "origin": 9,
+      "destination": 4,
+      "cents": 250,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 91,
+      "origin": 9,
+      "destination": 3,
+      "cents": 300,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 90,
+      "origin": 9,
+      "destination": 2,
+      "cents": 350,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 89,
+      "origin": 9,
+      "destination": 1,
+      "cents": 400,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 88,
+      "origin": 8,
+      "destination": 12,
+      "cents": 200,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 87,
+      "origin": 8,
+      "destination": 11,
+      "cents": 150,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 86,
+      "origin": 8,
+      "destination": 10,
+      "cents": 100,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 85,
+      "origin": 8,
+      "destination": 9,
+      "cents": 50,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 84,
+      "origin": 8,
+      "destination": 7,
+      "cents": 50,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 83,
+      "origin": 8,
+      "destination": 6,
+      "cents": 100,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 82,
+      "origin": 8,
+      "destination": 5,
+      "cents": 150,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 81,
+      "origin": 8,
+      "destination": 4,
+      "cents": 200,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 80,
+      "origin": 8,
+      "destination": 3,
+      "cents": 250,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 79,
+      "origin": 8,
+      "destination": 2,
+      "cents": 300,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 78,
+      "origin": 8,
+      "destination": 1,
+      "cents": 350,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 77,
+      "origin": 7,
+      "destination": 12,
+      "cents": 250,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 76,
+      "origin": 7,
+      "destination": 11,
+      "cents": 200,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 75,
+      "origin": 7,
+      "destination": 10,
+      "cents": 150,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 74,
+      "origin": 7,
+      "destination": 9,
+      "cents": 100,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 73,
+      "origin": 7,
+      "destination": 8,
+      "cents": 50,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 72,
+      "origin": 7,
+      "destination": 6,
+      "cents": 50,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 71,
+      "origin": 7,
+      "destination": 5,
+      "cents": 100,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 70,
+      "origin": 7,
+      "destination": 4,
+      "cents": 150,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 69,
+      "origin": 7,
+      "destination": 3,
+      "cents": 200,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 68,
+      "origin": 7,
+      "destination": 2,
+      "cents": 250,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 67,
+      "origin": 7,
+      "destination": 1,
+      "cents": 300,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 66,
+      "origin": 6,
+      "destination": 12,
+      "cents": 300,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 65,
+      "origin": 6,
+      "destination": 11,
+      "cents": 250,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 64,
+      "origin": 6,
+      "destination": 10,
+      "cents": 200,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 63,
+      "origin": 6,
+      "destination": 9,
+      "cents": 150,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 62,
+      "origin": 6,
+      "destination": 8,
+      "cents": 100,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 61,
+      "origin": 6,
+      "destination": 7,
+      "cents": 50,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 60,
+      "origin": 6,
+      "destination": 5,
+      "cents": 50,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 59,
+      "origin": 6,
+      "destination": 4,
+      "cents": 100,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 58,
+      "origin": 6,
+      "destination": 3,
+      "cents": 150,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 57,
+      "origin": 6,
+      "destination": 2,
+      "cents": 200,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 56,
+      "origin": 6,
+      "destination": 1,
+      "cents": 250,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 55,
+      "origin": 5,
+      "destination": 12,
+      "cents": 350,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 54,
+      "origin": 5,
+      "destination": 11,
+      "cents": 300,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 53,
+      "origin": 5,
+      "destination": 10,
+      "cents": 250,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 52,
+      "origin": 5,
+      "destination": 9,
+      "cents": 200,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 51,
+      "origin": 5,
+      "destination": 8,
+      "cents": 150,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 50,
+      "origin": 5,
+      "destination": 7,
+      "cents": 100,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 49,
+      "origin": 5,
+      "destination": 6,
+      "cents": 50,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 48,
+      "origin": 5,
+      "destination": 4,
+      "cents": 50,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 47,
+      "origin": 5,
+      "destination": 3,
+      "cents": 100,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 46,
+      "origin": 5,
+      "destination": 2,
+      "cents": 150,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 45,
+      "origin": 5,
+      "destination": 1,
+      "cents": 200,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 44,
+      "origin": 4,
+      "destination": 12,
+      "cents": 400,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 43,
+      "origin": 4,
+      "destination": 11,
+      "cents": 350,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 42,
+      "origin": 4,
+      "destination": 10,
+      "cents": 300,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 41,
+      "origin": 4,
+      "destination": 9,
+      "cents": 250,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 40,
+      "origin": 4,
+      "destination": 8,
+      "cents": 200,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 39,
+      "origin": 4,
+      "destination": 7,
+      "cents": 150,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 38,
+      "origin": 4,
+      "destination": 6,
+      "cents": 100,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 37,
+      "origin": 4,
+      "destination": 5,
+      "cents": 50,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 36,
+      "origin": 4,
+      "destination": 3,
+      "cents": 50,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 35,
+      "origin": 4,
+      "destination": 2,
+      "cents": 100,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 34,
+      "origin": 4,
+      "destination": 1,
+      "cents": 150,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 33,
+      "origin": 3,
+      "destination": 12,
+      "cents": 450,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 32,
+      "origin": 3,
+      "destination": 11,
+      "cents": 400,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 31,
+      "origin": 3,
+      "destination": 10,
+      "cents": 350,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 30,
+      "origin": 3,
+      "destination": 9,
+      "cents": 300,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 29,
+      "origin": 3,
+      "destination": 8,
+      "cents": 250,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 28,
+      "origin": 3,
+      "destination": 7,
+      "cents": 200,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 27,
+      "origin": 3,
+      "destination": 6,
+      "cents": 150,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 26,
+      "origin": 3,
+      "destination": 5,
+      "cents": 100,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 25,
+      "origin": 3,
+      "destination": 4,
+      "cents": 50,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 24,
+      "origin": 3,
+      "destination": 2,
+      "cents": 50,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 23,
+      "origin": 3,
+      "destination": 1,
+      "cents": 100,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 22,
+      "origin": 2,
+      "destination": 12,
+      "cents": 500,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 21,
+      "origin": 2,
+      "destination": 11,
+      "cents": 450,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 20,
+      "origin": 2,
+      "destination": 10,
+      "cents": 400,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 19,
+      "origin": 2,
+      "destination": 9,
+      "cents": 350,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 18,
+      "origin": 2,
+      "destination": 8,
+      "cents": 300,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 17,
+      "origin": 2,
+      "destination": 7,
+      "cents": 250,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 16,
+      "origin": 2,
+      "destination": 6,
+      "cents": 200,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 15,
+      "origin": 2,
+      "destination": 5,
+      "cents": 150,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 14,
+      "origin": 2,
+      "destination": 4,
+      "cents": 100,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 13,
+      "origin": 2,
+      "destination": 3,
+      "cents": 50,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 12,
+      "origin": 2,
+      "destination": 1,
+      "cents": 50,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 11,
+      "origin": 1,
+      "destination": 12,
+      "cents": 550,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 10,
+      "origin": 1,
+      "destination": 11,
+      "cents": 500,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 9,
+      "origin": 1,
+      "destination": 10,
+      "cents": 450,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 8,
+      "origin": 1,
+      "destination": 9,
+      "cents": 400,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 7,
+      "origin": 1,
+      "destination": 8,
+      "cents": 350,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 6,
+      "origin": 1,
+      "destination": 7,
+      "cents": 300,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 5,
+      "origin": 1,
+      "destination": 6,
+      "cents": 250,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 4,
+      "origin": 1,
+      "destination": 5,
+      "cents": 200,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 3,
+      "origin": 1,
+      "destination": 4,
+      "cents": 150,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 2,
+      "origin": 1,
+      "destination": 3,
+      "cents": 100,
+      "effective": "2020-01-01"
+    },
+    {
+      "id": 1,
+      "origin": 1,
+      "destination": 2,
+      "cents": 50,
+      "effective": "2020-01-01"
+    }
+  ]
+}
